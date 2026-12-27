@@ -1083,8 +1083,8 @@
             "value": true
           },
           "artifact": {
-            "size": 57296615,
-            "MD5": "d692cc648aa19e9999b6b6e01138e32b",
+            "size": 57298558,
+            "MD5": "7752a9977310a12bf3b9ec61c3b46e83",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/steelpact-tacz-sbw-tweaks-1.2.0.jar",
             "path": "mods/steelpact-tacz-sbw-tweaks-1.2.0.jar"
           }
