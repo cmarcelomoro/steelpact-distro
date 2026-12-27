@@ -1069,8 +1069,8 @@
             "value": true
           },
           "artifact": {
-            "size": 658766288,
-            "MD5": "b56ba15013d5c052ed61af8ed07ce2c6",
+            "size": 658766302,
+            "MD5": "95b1f7ba5fe4b19b7a6798a9feaf0dd4",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar",
             "path": "mods/SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar"
           }
