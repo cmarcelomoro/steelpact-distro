@@ -572,45 +572,647 @@
           ]
         },
         {
-          "id": "mods-superbwarfare-0.8.10-snapshot-mc1.20.1-804d21e.jar",
-          "name": "superbwarfare-0.8.10-snapshot-mc1.20.1-804d21e.jar",
+          "id": "mods-acceleratedrendering-1.0.18-1.20.1-alpha.jar",
+          "name": "acceleratedrendering-1.0.18-1.20.1-alpha.jar",
           "type": "File",
           "required": {
             "value": true
           },
           "artifact": {
-            "size": 125565801,
-            "MD5": "72c716badcb5427dc4b5b2b7e53a210a",
-            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-1.0.0/superbwarfare-0.8.10-snapshot-mc1.20.1-804d21e.jar",
-            "path": "mods/superbwarfare-0.8.10-snapshot-mc1.20.1-804d21e.jar"
+            "size": 929086,
+            "MD5": "3d88ced70908cc2f5931a0b8875bfded",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/acceleratedrendering-1.0.18-1.20.1-alpha.jar",
+            "path": "mods/acceleratedrendering-1.0.18-1.20.1-alpha.jar"
           }
         },
         {
-          "id": "mods-geckolib-forge-1.20.1-4.7.4.jar",
-          "name": "geckolib-forge-1.20.1-4.7.4.jar",
+          "id": "mods-architectury-9.2.14-forge.jar",
+          "name": "architectury-9.2.14-forge.jar",
           "type": "File",
           "required": {
             "value": true
           },
           "artifact": {
-            "size": 1013210,
-            "MD5": "13892e4f925b758498e7db2f2235da08",
-            "url": "https://cmarcelomoro.github.io/steelpact-distro/mods/geckolib-forge-1.20.1-4.7.4.jar",
-            "path": "mods/geckolib-forge-1.20.1-4.7.4.jar"
+            "size": 580602,
+            "MD5": "76b40d407b6bf0257dd1dab6d3d395d5",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/architectury-9.2.14-forge.jar",
+            "path": "mods/architectury-9.2.14-forge.jar"
           }
         },
         {
-          "id": "mods-kotlinforforge-4.12.0-all.jar",
-          "name": "kotlinforforge-4.12.0-all.jar",
+          "id": "mods-badpackets-forge-0.4.3.jar",
+          "name": "badpackets-forge-0.4.3.jar",
           "type": "File",
           "required": {
             "value": true
           },
           "artifact": {
-            "size": 7442998,
-            "MD5": "d6a40dede74edbe646b34a1bafd53b4d",
-            "url": "https://cmarcelomoro.github.io/steelpact-distro/mods/kotlinforforge-4.12.0-all.jar",
-            "path": "mods/kotlinforforge-4.12.0-all.jar"
+            "size": 27919,
+            "MD5": "4ac6c52d62eadf03c64df02ee74f42b5",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/badpackets-forge-0.4.3.jar",
+            "path": "mods/badpackets-forge-0.4.3.jar"
+          }
+        },
+        {
+          "id": "mods-bocchium-1.20.1-0.0.3.jar",
+          "name": "bocchium-1.20.1-0.0.3.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 10201,
+            "MD5": "afdc4b3bbc92d7b70a657696ace846d6",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/bocchium-1.20.1-0.0.3.jar",
+            "path": "mods/bocchium-1.20.1-0.0.3.jar"
+          }
+        },
+        {
+          "id": "mods-Chunky-1.3.146.jar",
+          "name": "Chunky-1.3.146.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 341451,
+            "MD5": "ed46120ac4f30ec8e03f6416e295577c",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/Chunky-1.3.146.jar",
+            "path": "mods/Chunky-1.3.146.jar"
+          }
+        },
+        {
+          "id": "mods-cloth-config-11.1.136-forge.jar",
+          "name": "cloth-config-11.1.136-forge.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 1181413,
+            "MD5": "ca5de5acbcb4a30c010aa6953bd7ef53",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/cloth-config-11.1.136-forge.jar",
+            "path": "mods/cloth-config-11.1.136-forge.jar"
+          }
+        },
+        {
+          "id": "mods-cruor-forge-1.20.1-0.1.5-beta.jar",
+          "name": "cruor-forge-1.20.1-0.1.5-beta.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 804520,
+            "MD5": "2e92494f087e4feed398dd31781630be",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/cruor-forge-1.20.1-0.1.5-beta.jar",
+            "path": "mods/cruor-forge-1.20.1-0.1.5-beta.jar"
+          }
+        },
+        {
+          "id": "mods-CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
+          "name": "CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 22474,
+            "MD5": "a675b07bb3fbe0d6a8d9559190133fd3",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/CullLessLeaves-Reforged-1.20.1-1.0.5.jar",
+            "path": "mods/CullLessLeaves-Reforged-1.20.1-1.0.5.jar"
+          }
+        },
+        {
+          "id": "mods-curios-forge-5.14.1+1.20.1.jar",
+          "name": "curios-forge-5.14.1+1.20.1.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 398066,
+            "MD5": "2fdcc97cbc66c4b2492b407c792e7159",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/curios-forge-5.14.1_1.20.1.jar",
+            "path": "mods/curios-forge-5.14.1+1.20.1.jar"
+          }
+        },
+        {
+          "id": "mods-embeddium-0.3.31+mc1.20.1.jar",
+          "name": "embeddium-0.3.31+mc1.20.1.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 1320675,
+            "MD5": "1dfb2ee49ce9ad5d484ff3eea0d628b7",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/embeddium-0.3.31_mc1.20.1.jar",
+            "path": "mods/embeddium-0.3.31+mc1.20.1.jar"
+          }
+        },
+        {
+          "id": "mods-endlessammo-2.0.jar",
+          "name": "endlessammo-2.0.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 113576,
+            "MD5": "238a1ec7ddfdd0c76dd15400a76de8b3",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/endlessammo-2.0.jar",
+            "path": "mods/endlessammo-2.0.jar"
+          }
+        },
+        {
+          "id": "mods-Explosion-Overhaul-0.2.3.0-forge-(1).jar",
+          "name": "Explosion-Overhaul-0.2.3.0-forge-(1).jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 84444256,
+            "MD5": "8fd568f3a690b4eabed4a8893dace3ea",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/Explosion-Overhaul-0.2.3.0-forge-_1.jar",
+            "path": "mods/Explosion-Overhaul-0.2.3.0-forge-(1).jar"
+          }
+        },
+        {
+          "id": "mods-ferritecore-6.0.1-forge.jar",
+          "name": "ferritecore-6.0.1-forge.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 123034,
+            "MD5": "f52f538207a4829d7060550092ce2383",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/ferritecore-6.0.1-forge.jar",
+            "path": "mods/ferritecore-6.0.1-forge.jar"
+          }
+        },
+        {
+          "id": "mods-geckolib-forge-1.20.1-4.8.4.jar",
+          "name": "geckolib-forge-1.20.1-4.8.4.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 1038209,
+            "MD5": "83c73bcbf5778235569025ed968dc3ec",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/geckolib-forge-1.20.1-4.8.4.jar",
+            "path": "mods/geckolib-forge-1.20.1-4.8.4.jar"
+          }
+        },
+        {
+          "id": "mods-gemrender-0.1.22.jar",
+          "name": "gemrender-0.1.22.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 9423390,
+            "MD5": "7974a322727713ec879b5c77f681ecde",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/gemrender-0.1.22.jar",
+            "path": "mods/gemrender-0.1.22.jar"
+          }
+        },
+        {
+          "id": "mods-golemcore-forge-1.0.6-1.20.1.jar",
+          "name": "golemcore-forge-1.0.6-1.20.1.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 2548425,
+            "MD5": "583f10aef83a6008f04ca18a1884d62f",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/golemcore-forge-1.0.6-1.20.1.jar",
+            "path": "mods/golemcore-forge-1.0.6-1.20.1.jar"
+          }
+        },
+        {
+          "id": "mods-Gunfire Overhaul-0.1.6-a.jar",
+          "name": "Gunfire Overhaul-0.1.6-a.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 6125997,
+            "MD5": "85e361d97cf30e7aaaf1c1ec14c33912",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/Gunfire_Overhaul-0.1.6-a.jar",
+            "path": "mods/Gunfire Overhaul-0.1.6-a.jar"
+          }
+        },
+        {
+          "id": "mods-hbm-steelpact-edition-0.1.7.jar",
+          "name": "hbm-steelpact-edition-0.1.7.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 74087244,
+            "MD5": "8eb38aa853774f49d2d1ca9062586db0",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/hbm-steelpact-edition-0.1.7.jar",
+            "path": "mods/hbm-steelpact-edition-0.1.7.jar"
+          }
+        },
+        {
+          "id": "mods-ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+          "name": "ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 532063,
+            "MD5": "4d776686d7da62146099484b8c9e14af",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/ImmediatelyFast-Forge-1.5.5_1.20.4.jar",
+            "path": "mods/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar"
+          }
+        },
+        {
+          "id": "mods-journeymap-forge-1.20.1-6.0.7.jar",
+          "name": "journeymap-forge-1.20.1-6.0.7.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 4353808,
+            "MD5": "10141a21c0c2d60a5af60c9e49c7ced8",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/journeymap-forge-1.20.1-6.0.7.jar",
+            "path": "mods/journeymap-forge-1.20.1-6.0.7.jar"
+          }
+        },
+        {
+          "id": "mods-komodo-1.20.1-Forge-1.2.3.jar",
+          "name": "komodo-1.20.1-Forge-1.2.3.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 878174,
+            "MD5": "e6ad35f71bcd1c0a5e27a97850b694a8",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/komodo-1.20.1-Forge-1.2.3.jar",
+            "path": "mods/komodo-1.20.1-Forge-1.2.3.jar"
+          }
+        },
+        {
+          "id": "mods-kotlinforforge-4.13.0-all.jar",
+          "name": "kotlinforforge-4.13.0-all.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 8131545,
+            "MD5": "e44f0dfa0c4e1249d6daf1887bdd87ed",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/kotlinforforge-4.13.0-all.jar",
+            "path": "mods/kotlinforforge-4.13.0-all.jar"
+          }
+        },
+        {
+          "id": "mods-leaningornot-1.20.1-0.3.5-BETA.jar",
+          "name": "leaningornot-1.20.1-0.3.5-BETA.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 65439,
+            "MD5": "91cb166cd89ae250b7b2f20155adf17d",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/leaningornot-1.20.1-0.3.5-BETA.jar",
+            "path": "mods/leaningornot-1.20.1-0.3.5-BETA.jar"
+          }
+        },
+        {
+          "id": "mods-Mekanism-1.20.1-10.4.16.homebaked-all.jar",
+          "name": "Mekanism-1.20.1-10.4.16.homebaked-all.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 14986774,
+            "MD5": "c500055c7c09e03187e635978e839576",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/Mekanism-1.20.1-10.4.16.homebaked-all.jar",
+            "path": "mods/Mekanism-1.20.1-10.4.16.homebaked-all.jar"
+          }
+        },
+        {
+          "id": "mods-mezz_config-1.20.1-forge-0.7.1.jar",
+          "name": "mezz_config-1.20.1-forge-0.7.1.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 387068,
+            "MD5": "89d8d8f4b587c5a64cd9d2f5fab0dddd",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/mezz_config-1.20.1-forge-0.7.1.jar",
+            "path": "mods/mezz_config-1.20.1-forge-0.7.1.jar"
+          }
+        },
+        {
+          "id": "mods-modernfix-forge-5.28.0-mc1.20.1.jar",
+          "name": "modernfix-forge-5.28.0-mc1.20.1.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 1016430,
+            "MD5": "d26cb8a0caa3529cdb251d91e551bb10",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/modernfix-forge-5.28.0-mc1.20.1.jar",
+            "path": "mods/modernfix-forge-5.28.0-mc1.20.1.jar"
+          }
+        },
+        {
+          "id": "mods-neo-voxy-0.3.5-local-waterfix.1-mc1.20.1-forge-client.jar",
+          "name": "neo-voxy-0.3.5-local-waterfix.1-mc1.20.1-forge-client.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 14155132,
+            "MD5": "dd20126711cb789b6a6a06a08378235d",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/neo-voxy-0.3.5-local-waterfix.1-mc1.20.1-forge-client.jar",
+            "path": "mods/neo-voxy-0.3.5-local-waterfix.1-mc1.20.1-forge-client.jar"
+          }
+        },
+        {
+          "id": "mods-player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+          "name": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 181437,
+            "MD5": "46f8554181d4d240075ea4919d01fd01",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/player-animation-lib-forge-1.0.2-rc1_1.20.jar",
+            "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar"
+          }
+        },
+        {
+          "id": "mods-quantified%20api-omni-2.2.4.jar",
+          "name": "quantified%20api-omni-2.2.4.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 9578100,
+            "MD5": "38add6acab2a548e662b75de57e7b8a9",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/quantified_api-omni-2.2.4.jar",
+            "path": "mods/quantified%20api-omni-2.2.4.jar"
+          }
+        },
+        {
+          "id": "mods-ragdollified-forge-1.20.1-1.2.2.jar",
+          "name": "ragdollified-forge-1.20.1-1.2.2.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 1452348,
+            "MD5": "6093531be45c3ebefb1d059240f69df4",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/ragdollified-forge-1.20.1-1.2.2.jar",
+            "path": "mods/ragdollified-forge-1.20.1-1.2.2.jar"
+          }
+        },
+        {
+          "id": "mods-ragdollifiedpc-forge-1.20.1-0.2.3-BETA.jar",
+          "name": "ragdollifiedpc-forge-1.20.1-0.2.3-BETA.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 150731,
+            "MD5": "d411eaed6e8b8398c144d80cf732a8cd",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/ragdollifiedpc-forge-1.20.1-0.2.3-BETA.jar",
+            "path": "mods/ragdollifiedpc-forge-1.20.1-0.2.3-BETA.jar"
+          }
+        },
+        {
+          "id": "mods-ragdollifiedpr-forge-1.20.1-0.1.7-BETA.jar",
+          "name": "ragdollifiedpr-forge-1.20.1-0.1.7-BETA.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 165743,
+            "MD5": "2c6a9e191c4989162b6e655d61d88243",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/ragdollifiedpr-forge-1.20.1-0.1.7-BETA.jar",
+            "path": "mods/ragdollifiedpr-forge-1.20.1-0.1.7-BETA.jar"
+          }
+        },
+        {
+          "id": "mods-RoughlyEnoughItems-12.1.785-forge.jar",
+          "name": "RoughlyEnoughItems-12.1.785-forge.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 2384003,
+            "MD5": "789cc933dc48d77a49e17edf607b602d",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/RoughlyEnoughItems-12.1.785-forge.jar",
+            "path": "mods/RoughlyEnoughItems-12.1.785-forge.jar"
+          }
+        },
+        {
+          "id": "mods-saturn-mc1.20.1-0.1.3.jar",
+          "name": "saturn-mc1.20.1-0.1.3.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 92319,
+            "MD5": "56a9a1cc126425b04acc5f8bd7ed67f1",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/saturn-mc1.20.1-0.1.3.jar",
+            "path": "mods/saturn-mc1.20.1-0.1.3.jar"
+          }
+        },
+        {
+          "id": "mods-SteelPact-1.20.1-1.0.0.jar",
+          "name": "SteelPact-1.20.1-1.0.0.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 2039382,
+            "MD5": "82829e027af01d75fdf731ae1dd7a97a",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-1.20.1-1.0.0.jar",
+            "path": "mods/SteelPact-1.20.1-1.0.0.jar"
+          }
+        },
+        {
+          "id": "mods-SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar",
+          "name": "SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 658745943,
+            "MD5": "9c97dceb48edbb9ee64c6bc3121df223",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar",
+            "path": "mods/SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar"
+          }
+        },
+        {
+          "id": "mods-steelpact-tacz-sbw-tweaks-1.2.0.jar",
+          "name": "steelpact-tacz-sbw-tweaks-1.2.0.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 57296615,
+            "MD5": "d692cc648aa19e9999b6b6e01138e32b",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/steelpact-tacz-sbw-tweaks-1.2.0.jar",
+            "path": "mods/steelpact-tacz-sbw-tweaks-1.2.0.jar"
+          }
+        },
+        {
+          "id": "mods-tacz_first_to_third-forge-1.20.1-1.2.0.jar",
+          "name": "tacz_first_to_third-forge-1.20.1-1.2.0.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 161759,
+            "MD5": "1b448392907c38acc1495e708bad00df",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/tacz_first_to_third-forge-1.20.1-1.2.0.jar",
+            "path": "mods/tacz_first_to_third-forge-1.20.1-1.2.0.jar"
+          }
+        },
+        {
+          "id": "mods-tacz-forge-1.20.1-1.2.0-hotfix2.jar",
+          "name": "tacz-forge-1.20.1-1.2.0-hotfix2.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 68743903,
+            "MD5": "8b7de98cc70a83baa25220f853434ae0",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/tacz-forge-1.20.1-1.2.0-hotfix2.jar",
+            "path": "mods/tacz-forge-1.20.1-1.2.0-hotfix2.jar"
+          }
+        },
+        {
+          "id": "mods-voicechat-forge-1.20.1-2.6.28.jar",
+          "name": "voicechat-forge-1.20.1-2.6.28.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 4941883,
+            "MD5": "9689f50d3e7c3814f0293e884f3062f4",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/voicechat-forge-1.20.1-2.6.28.jar",
+            "path": "mods/voicechat-forge-1.20.1-2.6.28.jar"
+          }
+        },
+        {
+          "id": "mods-vss-0.3.9-steelpact.2-forge-1.20.1.jar",
+          "name": "vss-0.3.9-steelpact.2-forge-1.20.1.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 13262914,
+            "MD5": "5de713ffe7a5aa89548090e8ee48cdd9",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/vss-0.3.9-steelpact.2-forge-1.20.1.jar",
+            "path": "mods/vss-0.3.9-steelpact.2-forge-1.20.1.jar"
+          }
+        },
+        {
+          "id": "mods-wthit-1.20.1-forge-8.21.2.jar",
+          "name": "wthit-1.20.1-forge-8.21.2.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 836237,
+            "MD5": "91c2d8b56afe740f4e9d825c5cd371b7",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/wthit-1.20.1-forge-8.21.2.jar",
+            "path": "mods/wthit-1.20.1-forge-8.21.2.jar"
+          }
+        },
+        {
+          "id": "mods-zarith-forge-1.20.1-0.3.0.jar",
+          "name": "zarith-forge-1.20.1-0.3.0.jar",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 11867061,
+            "MD5": "6e29fbf592702d2d696716687fbd16d6",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/zarith-forge-1.20.1-0.3.0.jar",
+            "path": "mods/zarith-forge-1.20.1-0.3.0.jar"
+          }
+        },
+        {
+          "id": "tacz-SteelPact-GunsPack-0.8-Alpha.zip",
+          "name": "SteelPact-GunsPack-0.8-Alpha.zip",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 528416157,
+            "MD5": "d2cf5360facc5673d14adbebdbfe6b2e",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-GunsPack-0.8-Alpha.zip",
+            "path": "tacz/SteelPact-GunsPack-0.8-Alpha.zip"
+          }
+        },
+        {
+          "id": "tacz-Huinuo's scope v0.0.8_hotfix.zip",
+          "name": "Huinuo's scope v0.0.8_hotfix.zip",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 3132106,
+            "MD5": "19c34fb814cde833742a73ccf0cf980d",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/Huinuo_s_scope_v0.0.8_hotfix.zip",
+            "path": "tacz/Huinuo's scope v0.0.8_hotfix.zip"
+          }
+        },
+        {
+          "id": "tacz-steelpact_stims_pack.zip",
+          "name": "steelpact_stims_pack.zip",
+          "type": "File",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 1261697,
+            "MD5": "d15a1f353f4c31e92ce73a5c8de35f59",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/steelpact_stims_pack.zip",
+            "path": "tacz/steelpact_stims_pack.zip"
           }
         }
       ]
