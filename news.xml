@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>SteelPact Oficial — Changelogs</title>
+    <link>https://github.com/cmarcelomoro/steelpact-distro/releases/tag/v1.20.1-2.0.0</link>
+    <description>Notas de atualização e correções do modpack SteelPact (Minecraft 1.20.1).</description>
+    <language>pt-BR</language>
+
+    <item>
+      <title>[v2.0.0] Correções de worldgen (HBM) e munições HE (SBW / VehiclePack)</title>
+      <link>https://github.com/cmarcelomoro/steelpact-distro/releases/tag/v1.20.1-2.0.0</link>
+      <guid isPermaLink="false">steelpact-2.0.0-2026-12-29-0300</guid>
+      <category>v2.0.0</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Tue, 29 Dec 2026 03:00:00 -0400</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> <code>v2.0.0</code> &bull; <strong>Data/Hora:</strong> 29/12/2026 às 03:00 (-04:00)</p>
+        <h3>Correções</h3>
+        <ul>
+          <li><strong>HBM SteelPact Edition (<code>v0.1.8</code>):</strong> corrigido crash/travamento no servidor durante pré-geração de chunks (Chunky) causado por <code>MultiblockSurface</code> consultando um <code>clientCoreHint</code> obsoleto fora dos limites do <code>WorldGenRegion</code>. Agora o cache é <code>ThreadLocal</code>, ignorado em worldgen, com checagem <code>hasChunk</code> e inicialização thread-safe.</li>
+          <li><strong>SuperbWarfare / VehiclePack (<code>v0.3.20-beta-stable</code>):</strong> corrigido o ID inexistente <code>superbwarfare:he_shell</code> no canhão 105 mm M102 do <code>AC-130U</code> para <code>superbwarfare:large_he_shell</code> (eliminando 5.566 avisos no servidor).</li>
+          <li><strong>SuperbWarfare / VehiclePack (<code>v0.3.20-beta-stable</code>):</strong> adicionada massa explosiva equivalente (<code>TntEquivalentKg</code>) em 40 veículos (59 overrides + 6 bases de arma) com munições <code>HE</code>/<code>IAI</code>/<code>MDZ</code> de 7,92 mm, 12,7 mm, 13,2 mm e 14,5 mm (incluindo <code>Yak-3</code>, <code>Yak-9U</code>, <code>Saab J21A-1</code>, <code>Ju 87 B-2</code>, <code>Mi-24</code>, <code>BTR</code> e linha <code>T-55/T-64/T-72/T-80/T-90</code>), eliminando o erro <code>BVP impact effect: explosive recipe without an explosive mass</code>.</li>
+          <li><strong>Launcher / Notícias:</strong> ativado o feed oficial de changelogs na aba <strong>NOTÍCIAS</strong> com data, hora, versão e lista de alterações.</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
+      <title>[v2.0.0] Fix de crash ao morrer (GuiRespawn OpenGL) e compatibilidade TaCZ 1.2.0</title>
+      <link>https://github.com/cmarcelomoro/SteelPact-Mod/releases/tag/v1.20.1-1.0.0-guirespawn-fix</link>
+      <guid isPermaLink="false">steelpact-2.0.0-2026-12-27-1927</guid>
+      <category>v2.0.0</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 19:27:02 -0300</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> <code>v2.0.0</code> &bull; <strong>Data/Hora:</strong> 27/12/2026 às 19:27 (-03:00)</p>
+        <h3>Correções</h3>
+        <ul>
+          <li><strong>SteelPact Mod (<code>SteelPact-1.20.1-1.0.0.jar</code>):</strong> removidas as chamadas legadas OpenGL 1.x em <code>GuiRespawn</code> que fechavam o cliente ~3 segundos após morrer (quando o mapa tático de respawn abria).</li>
+          <li><strong>Compatibilidade:</strong> exigência exclusiva do <code>TaCZ 1.2.0-hotfix2</code> e integração opcional com <code>SteelPact-GunsPack</code>.</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
+      <title>[v2.0.0] SuperbWarfare v0.3.19 — fixes de colisão aérea, join multiplayer e mixins</title>
+      <link>https://github.com/pietromiranda9378/SteelPact-SuperbWarfare/releases/tag/v0.3.19-beta-stable</link>
+      <guid isPermaLink="false">steelpact-2.0.0-2026-12-27-1808</guid>
+      <category>v2.0.0</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 18:08:36 -0400</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> <code>v2.0.0</code> &bull; <strong>Data/Hora:</strong> 27/12/2026 às 18:08 (-04:00)</p>
+        <h3>Correções</h3>
+        <ul>
+          <li><strong>Servidor dedicado:</strong> isolados <code>SoundClientMessage</code> e outros 14 pacotes de recebimento que causavam crash ao colidir aeronave em parede.</li>
+          <li><strong>Multiplayer (join):</strong> corrigido vazamento de estado em <code>FarActorClient</code> (<code>BufferBuilder.discard()</code> → <code>Already building!</code>) que derrubava clientes ao entrar com outro jogador online.</li>
+          <li><strong>Mixins:</strong> reconstruído com mapeamento SRG completo (<code>compileJava-mappings.tsrg</code>), eliminando erro de carregamento em <code>BlockStateMixin</code>.</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
+      <title>[v2.0.0] GunsPack / Tweaks v0.56-alpha — binds e configs padrão (v2)</title>
+      <link>https://github.com/pietromiranda9378/SteelPact-GunsPack/releases</link>
+      <guid isPermaLink="false">steelpact-2.0.0-2026-12-27-1730</guid>
+      <category>v2.0.0</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 17:30:59 -0400</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> <code>v2.0.0</code> &bull; <strong>Data/Hora:</strong> 27/12/2026 às 17:30 (-04:00)</p>
+        <h3>Alterações</h3>
+        <ul>
+          <li>Empacotados 224 keybinds curados (incluindo <code>key.steelpact.factions</code> em <code>P</code>) e 115 arquivos de configuração padrão (<code>DEFAULTS_VERSION = 2</code>) no <code>steelpact-tacz-sbw-tweaks</code>.</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
+      <title>[v2.0.0] Estabilidade inicial do servidor dedicado e sync de dados</title>
+      <link>https://github.com/cmarcelomoro/steelpact-distro/releases/tag/v1.20.1-2.0.0</link>
+      <guid isPermaLink="false">steelpact-2.0.0-2026-12-27-1712</guid>
+      <category>v2.0.0</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 17:12:23 -0400</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> <code>v2.0.0</code> &bull; <strong>Data/Hora:</strong> 27/12/2026 às 17:12 (-04:00)</p>
+        <h3>Correções</h3>
+        <ul>
+          <li><strong>SuperbWarfare <code>v0.3.17-beta-stable</code>:</strong> corrigido <code>ClassCastException</code> (<code>LinkedHashMap</code> → <code>Json</code>) em <code>DataSyncMessageKt</code> ao entrar no servidor.</li>
+          <li><strong>SuperbWarfare <code>v0.3.16-beta-stable</code>:</strong> isolada referência de cliente (<code>LocalPlayer</code>) em <code>VehicleEntity</code> durante registro no servidor dedicado.</li>
+          <li><strong>Tweaks <code>v0.54</code> / <code>v0.55-alpha</code>:</strong> corrigido crash de <code>Screen</code> no servidor dedicado e eliminado spam de erro do <code>ClientIndexManager</code>.</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+  </channel>
+</rss>

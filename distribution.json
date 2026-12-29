@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "rss": "",
+  "rss": "https://cmarcelomoro.github.io/steelpact-distro/news.xml",
   "servers": [
     {
       "id": "SteelPact-1.20.1",
@@ -810,17 +810,17 @@
           }
         },
         {
-          "id": "mods-hbm-steelpact-edition-0.1.7.jar",
-          "name": "hbm-steelpact-edition-0.1.7.jar",
+          "id": "mods-hbm-steelpact-edition-0.1.8.jar",
+          "name": "hbm-steelpact-edition-0.1.8.jar",
           "type": "File",
           "required": {
             "value": true
           },
           "artifact": {
-            "size": 74087244,
-            "MD5": "8eb38aa853774f49d2d1ca9062586db0",
-            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/hbm-steelpact-edition-0.1.7.jar",
-            "path": "mods/hbm-steelpact-edition-0.1.7.jar"
+            "size": 74086807,
+            "MD5": "fb2d76a8dafe05146e23217ce978334a",
+            "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/hbm-steelpact-edition-0.1.8.jar",
+            "path": "mods/hbm-steelpact-edition-0.1.8.jar"
           }
         },
         {
@@ -1069,8 +1069,8 @@
             "value": true
           },
           "artifact": {
-            "size": 658766276,
-            "MD5": "d65e63939da56f4f91dfe068605fd460",
+            "size": 658766212,
+            "MD5": "8cfa7aa6dcd7e24a2e7a7294470a8201",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar",
             "path": "mods/SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar"
           }
