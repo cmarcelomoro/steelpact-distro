@@ -9,6 +9,28 @@
     <language>pt-BR</language>
 
     <item>
+      <title>[v2.0.0] Uniformes pré-1900 removidos, miras AK/DT, traçantes realistas e MP9 exclusivo</title>
+      <link>https://github.com/pietromiranda9378/SteelPact-GunsPack/releases/tag/v0.57-alpha</link>
+      <guid isPermaLink="false">steelpact-2.0.0-2026-12-29-2322</guid>
+      <category>v2.0.0</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Tue, 29 Dec 2026 23:22:00 -0400</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> <code>v2.0.0</code> &bull; <strong>Data/Hora:</strong> 29/12/2026 às 23:22 (-04:00)</p>
+        <h3>Alterações (<code>v0.57-alpha</code>)</h3>
+        <ul>
+          <li><strong>Uniformes (<code>tap-ganesha-armors</code>):</strong> removidos <strong>329</strong> itens arcaicos/pré-1900 (Guerra Civil Americana, Guerras Napoleônicas, medievais, antigos, etc.). Mantidos <strong>496</strong> itens (pré-WW1, WW1, WW2, Guerra Fria e WW3/moderno).</li>
+          <li><strong>Miras AK / Dovetail:</strong> todas as AKs e plataformas com trilho lateral dovetail (incluindo <code>eft:ak74m</code>, <code>eft:vpo101</code>, <code>eft:vpo209</code>, série <code>AK-10x</code>, <code>AS VAL</code>, <code>SR-3M</code>, <code>Saiga</code>, <code>PP-19</code>, <code>AN-94</code>, <code>SVD</code> e <code>RPK</code>) agora priorizam a versão dovetail quando disponível (<code>OKP-7 DT</code> com retículo circunflexo verde russo e <code>EKP-8-02</code>).</li>
+          <li><strong>1P87, VUDU e HAMR:</strong> <code>rfp:1p87</code> (RABasya) substitui <code>tacz:sight_1p87</code>; <code>tacz:scope_vudu</code> (TaCZ vanilla) substitui <code>maxstuff:vuduu</code>; <code>huinuo:leupoldhamr</code> (sem retículo reflex superior no modelo) foi remapeada para a <code>tacz:scope_hamr</code> funcional com alternância entre scope 3,25x e reflex superior 1,25x.</li>
+          <li><strong>Silenciador da MP9:</strong> removido <code>eft:mp9silencer</code> de <code>muzzle_9mm.json</code> — agora exclusivo da <code>eft:mp9n</code>.</li>
+          <li><strong>Traçantes:</strong> padrão alterado para <strong>Full Tracer</strong> em todas as armas e renderização refeita em 2 passes aditivos (<code>RenderType.eyes</code>) com halo colorido vívido e núcleo incandescente branco.</li>
+          <li><strong>Rastros cinza de fumaça:</strong> removidos de snipers, marksmans, fuzis, SMGs, escopetas e pistolas (mantidos em HMGs/MGs como <code>QJZ-171 .50</code> e <code>M2HB</code>, além de foguetes, mísseis, granadas e sinalizadores).</li>
+          <li><strong>Limpeza de erros:</strong> removidos 13 índices órfãos sem <code>_data.json</code> no <code>GunsPack</code> (eliminando erros de parse ao entrar no servidor) e corrigidos 24 caminhos de som ausentes no pacote de miras do Huinuo.</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
       <title>[v2.0.0] Correções de worldgen (HBM) e munições HE (SBW / VehiclePack)</title>
       <link>https://github.com/cmarcelomoro/steelpact-distro/releases/tag/v1.20.1-2.0.0</link>
       <guid isPermaLink="false">steelpact-2.0.0-2026-12-29-0300</guid>

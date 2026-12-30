@@ -1083,8 +1083,8 @@
             "value": true
           },
           "artifact": {
-            "size": 57371643,
-            "MD5": "2eb988db1e5ebfc157d0d5ca0bf3b7f3",
+            "size": 57361118,
+            "MD5": "df318da19c897f4ef170af5a7d5b2b72",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/steelpact-tacz-sbw-tweaks-1.2.0.jar",
             "path": "mods/steelpact-tacz-sbw-tweaks-1.2.0.jar"
           }
@@ -1181,8 +1181,8 @@
             "value": true
           },
           "artifact": {
-            "size": 528416157,
-            "MD5": "d2cf5360facc5673d14adbebdbfe6b2e",
+            "size": 528412632,
+            "MD5": "7b51abeeb142924513c24e49a82713db",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-GunsPack-0.8-Alpha.zip",
             "path": "tacz/SteelPact-GunsPack-0.8-Alpha.zip"
           }
@@ -1195,8 +1195,8 @@
             "value": true
           },
           "artifact": {
-            "size": 3132106,
-            "MD5": "19c34fb814cde833742a73ccf0cf980d",
+            "size": 3132211,
+            "MD5": "71ab68abd48ba4cc0010e22898e2683a",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/Huinuo_s_scope_v0.0.8_hotfix.zip",
             "path": "tacz/Huinuo's scope v0.0.8_hotfix.zip"
           }
