@@ -7,7 +7,7 @@
       "name": "SteelPact Oficial",
       "description": "Servidor Oficial SteelPact - Soberania e Guerra (Minecraft 1.20.1)",
       "icon": "https://cmarcelomoro.github.io/steelpact-distro/icon.png",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "address": "151.247.155.22:25705",
       "minecraftVersion": "1.20.1",
       "javaOptions": {
@@ -1055,8 +1055,8 @@
             "value": true
           },
           "artifact": {
-            "size": 2290322,
-            "MD5": "39f92ca7e98b1e45f227f427cf81b3f5",
+            "size": 2291163,
+            "MD5": "b56bdd2c798d463cd0f49e50f039a24c",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-1.20.1-1.0.0.jar",
             "path": "mods/SteelPact-1.20.1-1.0.0.jar"
           }
