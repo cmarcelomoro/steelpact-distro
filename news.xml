@@ -9,6 +9,38 @@
     <language>pt-BR</language>
 
     <item>
+      <title>[v2.0.0] Munições reais de veículos, Manual de Campo ilustrado e várias correções</title>
+      <link>https://github.com/pietromiranda9378/SteelPact-GunsPack/releases/tag/v0.58-alpha</link>
+      <guid isPermaLink="false">steelpact-2.0.0-2026-12-31-0105</guid>
+      <category>v2.0.0</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 01:05:00 -0400</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> v2.0.0 &bull; <strong>Data/Hora:</strong> 31/12/2026 às 01:05 (-04:00)</p>
+        <h3>O que mudou</h3>
+        <ul>
+          <li><strong>Munições reais para veículos:</strong> tanques, blindados, helicópteros e caças agora usam munições específicas (como 125mm 3BM60, 120mm DM53, 30mm 3UOF6, 25mm M792, mísseis Kornet, AIM-120, bombas FAB-250, Mk 83, GBU-38 e muito mais), com ícones próprios e remoção das munições genéricas que ficaram sem uso.</li>
+          <li><strong>Cintas e rearmamento prático:</strong> metralhadoras e autocanhões usam cintas (por exemplo, 250 tiros em um único item), enquanto projéteis de tanque, foguetes, mísseis e bombas são contados por unidade. Racks e pods de avião continuam sem precisar ser fabricados.</li>
+          <li><strong>Novas fichas técnicas e Tiers (0 a 5):</strong> ao passar o mouse em qualquer munição veicular você vê tipo, Tier, perfuração em milímetros, dano, coeficiente de pressão, velocidade, massa explosiva e alcance guiado (mínimo e máximo). Segure SHIFT para conferir a curva de perfuração e as plataformas compatíveis.</li>
+          <li><strong>Loadout terrestre melhorado:</strong> a tela de munição dos veículos terrestres agora mostra os ícones reais das munições e abre o card completo de características ao passar o mouse.</li>
+          <li><strong>Sobrepressão realista:</strong> impactos explosivos pesados, termobáricos e bombas agora aplicam sobrepressão proporcional à força real de cada ogiva dentro de veículos fechados.</li>
+          <li><strong>Economia industrial:</strong> todas as munições de veículos seguem exclusivas da Máquina de Montagem, exigindo materiais condizentes com a vida real — incluindo tungstênio, titânio, Semtex, circuitos avançados e urânio empobrecido para dardos modernos.</li>
+          <li><strong>Manual de Campo SteelPact:</strong> novos jogadores agora nascem com um guia ilustrado no inventário explicando facções, territórios, armas, veículos, indústria, penetração, sobrepressão, supressão, medicina e uniformes.</li>
+          <li><strong>Descrições renovadas:</strong> as descrições das armas e equipamentos foram reescritas em português (Brasil e Portugal) e inglês (EUA e Reino Unido), com textos curtos e temáticos no lugar das descrições antigas.</li>
+          <li><strong>Correções de combate e bugs:</strong>
+            <ul>
+              <li>Os traçantes ficaram mais finos e nítidos, mantendo o brilho realista.</li>
+              <li>Os MANPADS (como o Igla) não perdem mais o travamento de mira a cada pequena oscilação do alvo.</li>
+              <li>Os coletes táticos equipados no espaço das pernas agora protegem corretamente a região do peito (sem interferir no uso junto com o uniforme).</li>
+              <li>Corrigido o boneco do jogador ficando parado em pé em cima do corpo morto enquanto a tela de respawn está aberta.</li>
+              <li>Corrigidos avisos de receitas quebradas e carregamento de mapa no servidor.</li>
+            </ul>
+          </li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
       <title>[v2.0.0] Uniformes pré-1900 removidos, miras AK/DT, traçantes realistas e MP9 exclusivo</title>
       <link>https://github.com/pietromiranda9378/SteelPact-GunsPack/releases/tag/v0.57-alpha</link>
       <guid isPermaLink="false">steelpact-2.0.0-2026-12-29-2322</guid>

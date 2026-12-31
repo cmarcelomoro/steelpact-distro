@@ -1055,8 +1055,8 @@
             "value": true
           },
           "artifact": {
-            "size": 2118271,
-            "MD5": "c97eae1b57d27e2354d93a10025e5e18",
+            "size": 2118693,
+            "MD5": "de03db32e2938c70d1b518f434e31068",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-1.20.1-1.0.0.jar",
             "path": "mods/SteelPact-1.20.1-1.0.0.jar"
           }
@@ -1069,8 +1069,8 @@
             "value": true
           },
           "artifact": {
-            "size": 658766212,
-            "MD5": "8cfa7aa6dcd7e24a2e7a7294470a8201",
+            "size": 658769724,
+            "MD5": "cef896ba8169f74b7c9f4cf5ad9fad03",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar",
             "path": "mods/SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar"
           }
@@ -1083,8 +1083,8 @@
             "value": true
           },
           "artifact": {
-            "size": 57361118,
-            "MD5": "df318da19c897f4ef170af5a7d5b2b72",
+            "size": 58532501,
+            "MD5": "d110cf6117b5865f816dce8429d02f34",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/steelpact-tacz-sbw-tweaks-1.2.0.jar",
             "path": "mods/steelpact-tacz-sbw-tweaks-1.2.0.jar"
           }
@@ -1181,8 +1181,8 @@
             "value": true
           },
           "artifact": {
-            "size": 528412632,
-            "MD5": "7b51abeeb142924513c24e49a82713db",
+            "size": 528519121,
+            "MD5": "9f3f1acfb8e1e078fe834924d9c84529",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-GunsPack-0.8-Alpha.zip",
             "path": "tacz/SteelPact-GunsPack-0.8-Alpha.zip"
           }
