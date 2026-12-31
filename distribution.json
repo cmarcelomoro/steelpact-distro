@@ -1055,8 +1055,8 @@
             "value": true
           },
           "artifact": {
-            "size": 2291163,
-            "MD5": "b56bdd2c798d463cd0f49e50f039a24c",
+            "size": 2296633,
+            "MD5": "b48b87ef0cc02b275a966c97a300b941",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-1.20.1-1.0.0.jar",
             "path": "mods/SteelPact-1.20.1-1.0.0.jar"
           }
