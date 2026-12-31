@@ -9,6 +9,27 @@
     <language>pt-BR</language>
 
     <item>
+      <title>[v2.1.0] Cintos mistos inteligentes, tiers de munições no estoque militar e sistema de territórios unificado</title>
+      <link>https://github.com/pietromiranda9378/SteelPact-GunsPack/releases/tag/v0.59-alpha</link>
+      <guid isPermaLink="false">steelpact-2.1.0-2026-12-31-1600</guid>
+      <category>v2.1.0</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 -0400</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> v2.1.0 &bull; <strong>Data/Hora:</strong> 31/12/2026 às 16:00 (-04:00)</p>
+        <h3>O que mudou</h3>
+        <ul>
+          <li><strong>Cintos mistos inteligentes em veículos, helicópteros e aviões:</strong> canhões com cintas mistas (por exemplo, alternando projéteis explosivos e perfurantes) agora consomem cada tipo de munição na proporção real. Se um dos tipos acabar no meio do combate, a arma não trava: ela pula automaticamente o tipo esgotado, avisa na tela e continua disparando o que ainda resta no carregador.</li>
+          <li><strong>Zero desperdício de cintas:</strong> sobras parciais de cintas maiores ficam guardadas internamente no veículo e são devolvidas corretamente quando você descarrega ou troca de munição.</li>
+          <li><strong>Contador por tipo na tela:</strong> veículos terrestres, helicópteros e caças agora mostram quantos tiros ainda restam de cada tipo de munição dentro do cinto misto (destacando em vermelho o que acabou). Na tela de seleção de munição, passar o mouse exibe a divisão percentual do cinto.</li>
+          <li><strong>Munições ligadas ao Estoque Militar:</strong> todas as munições de armas de mão e de veículos agora têm Tier e valor de Poder Militar próprios dentro do estoque da facção — munições mais modernas e poderosas geram mais influência.</li>
+          <li><strong>Atualização unificada do sistema de facções e territórios:</strong> inclui vida e reconstrução de sub-territórios, integração industrial avançada, notícias globais, transferência de territórios conquistados, interface unificada e ajustes de guerra.</li>
+          <li><strong>Traçantes reajustados:</strong> os traçantes das armas de mão ficaram cerca de duas vezes mais espessos para equilibrar visibilidade e realismo em curtas e longas distâncias.</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
       <title>[v2.0.0] Munições reais de veículos, Manual de Campo ilustrado e várias correções</title>
       <link>https://github.com/pietromiranda9378/SteelPact-GunsPack/releases/tag/v0.58-alpha</link>
       <guid isPermaLink="false">steelpact-2.0.0-2026-12-31-0105</guid>
