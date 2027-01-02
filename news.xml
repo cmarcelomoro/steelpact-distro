@@ -9,6 +9,35 @@
     <language>pt-BR</language>
 
     <item>
+      <title>[v2.3.0] Radar funcional, travamento de mísseis e flares, retículo CCIP, painel 3D limpo e correções de travamentos</title>
+      <link>https://github.com/cmarcelomoro/steelpact-distro/releases/tag/v1.20.1-2.0.0</link>
+      <guid isPermaLink="false">steelpact-2.3.0-2027-01-02-0426</guid>
+      <category>v2.3.0</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 04:26:00 -0400</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> v2.3.0 &bull; <strong>Data/Hora:</strong> 02/01/2027 às 04:26 (-04:00)</p>
+        <h3>Novidades e Melhorias</h3>
+        <ul>
+          <li><strong>Radar 2D e terminal de radar de volta:</strong> aeronaves, helicópteros e veículos antiaéreos com radar agora exibem o radar 2D no canto da tela (detectando alvos próximos e distantes). Pressione <strong>H</strong> dentro do veículo para abrir o terminal completo de radar e <strong>;</strong> para alternar o alcance. Fora do veículo, a tecla <strong>H</strong> continua abrindo o menu de saúde normalmente.</li>
+          <li><strong>Travamento nativo em veículos antiaéreos:</strong> o Strela-10M2 e outros 8 veículos antiaéreos agora travam alvos aéreos diretamente com a tecla <strong>X</strong>.</li>
+          <li><strong>Stinger, Igla e mísseis portáteis reformulados:</strong> agora o travamento é muito mais estável (incluindo helicópteros voando baixo), os bipes de busca e travamento ficam em loop contínuo sem cortes nem pausas de 3 segundos, os mísseis perseguem o alvo após o disparo e flares realmente desviam a trajetória.</li>
+          <li><strong>Retículo de impacto (CCIP) nos HUDs modernos:</strong> caças, aviões e helicópteros agora mostram a marcação correta de onde o tiro ou bomba vai cair.</li>
+          <li><strong>Traçantes de armas mais realistas:</strong> as munições traçantes das armas de mão foram ajustadas para ficarem mais grossas, curtas e visíveis, sem parecerem um alfinete comprido.</li>
+        </ul>
+        <h3>Correções</h3>
+        <ul>
+          <li>Corrigido o travamento do servidor quando um míssil disparado pelo Ka-52 atingia um Strela.</li>
+          <li>Corrigido o problema que fazia o piloto principal perder a bolinha de mira do mouse em caças com assento de copiloto.</li>
+          <li>Removido o fundo acinzentado que aparecia atrás do painel 3D transparente dos caças modernos.</li>
+          <li>Removidos os avisos vermelhos de efeito no chat ao disparar foguetes do Smerch e do Grad (agora os foguetes contam com propulsão e rastro de fumaça corretos).</li>
+          <li>Corrigidos erros ao alternar armas em veículos, limitação de cadência incorreta no casulo de metralhadora do Tiger UHT e referências antigas de mísseis guiados em 16 armamentos de veículos/helicópteros.</li>
+          <li><strong>Aviso para quem via erro ao entrar no servidor:</strong> se aparecer erro de dados de projéteis na tela de conexão, basta atualizar o jogo pelo launcher para a versão <strong>v2.3.0</strong>.</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
       <title>[v2.2.1] Correção imediata de inicialização do SteelPact Mod</title>
       <link>https://github.com/cmarcelomoro/SteelPact-Mod/commits/1.20.1</link>
       <guid isPermaLink="false">steelpact-2.2.1-2027-01-02-0340</guid>
