@@ -9,6 +9,22 @@
     <language>pt-BR</language>
 
     <item>
+      <title>[v2.2.1] Correção imediata de inicialização do SteelPact Mod</title>
+      <link>https://github.com/cmarcelomoro/SteelPact-Mod/commits/1.20.1</link>
+      <guid isPermaLink="false">steelpact-2.2.1-2027-01-02-0340</guid>
+      <category>v2.2.1</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 03:40:00 -0300</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> v2.2.1 &bull; <strong>Data/Hora:</strong> 02/01/2027 às 03:40 (-03:00)</p>
+        <h3>Correção</h3>
+        <ul>
+          <li>Corrigido um erro que impedia o servidor e o jogo de carregarem o SteelPact Mod após a atualização v2.2.0 (o arquivo foi reempacotado corretamente com reobfuscação SRG de produção).</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
       <title>[v2.2.0] Blueprints nativas no HBM, 671 receitas realistas de armas, Editar Armamento, modo KOTH e correções de guerra</title>
       <link>https://github.com/cmarcelomoro/SteelPact-Mod/commits/1.20.1</link>
       <guid isPermaLink="false">steelpact-2.2.0-2027-01-02-0315</guid>
