@@ -9,6 +9,27 @@
     <language>pt-BR</language>
 
     <item>
+      <title>[v2.2.0] Blueprints nativas no HBM, 671 receitas realistas de armas, Editar Armamento, modo KOTH e correções de guerra</title>
+      <link>https://github.com/cmarcelomoro/SteelPact-Mod/commits/1.20.1</link>
+      <guid isPermaLink="false">steelpact-2.2.0-2027-01-02-0315</guid>
+      <category>v2.2.0</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 03:15:00 -0300</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> v2.2.0 &bull; <strong>Data/Hora:</strong> 02/01/2027 às 03:15 (-03:00)</p>
+        <h3>O que mudou</h3>
+        <ul>
+          <li><strong>Blueprints nativas no HBM:</strong> todas as blueprints de armas e veículos foram relocalizadas para o HBM (<code>Blueprint SteelPact</code>) com visual oficial do HBM — diferenciando arma padrão, arma editada com acessórios e veículo. Blueprints antigas continuam funcionando normalmente.</li>
+          <li><strong>671 receitas realistas de armas na Assembly Machine:</strong> todas as armas agora usam materiais base coerentes com sua fabricação real (aço, ferro, alumínio, titânio, tungstênio, cobre, madeira, baquelite, polímero, fibra de vidro, borracha, vidro e circuitos eletrônicos apenas quando a arma realmente possui eletrônica). As receitas de veículos foram mantidas intactas.</li>
+          <li><strong>Mesa de Blueprints com ícones reais:</strong> o painel de custo da Caixa de Blueprints agora exibe o ícone de cada material e a quantidade exata para todas as armas e veículos (com rolagem e dica detalhada ao passar o mouse).</li>
+          <li><strong>Nova tela &ldquo;Editar Armamento&rdquo;:</strong> o botão &ldquo;Bancada 3D&rdquo; foi renomeado para <strong>Editar Armamento</strong> e agora conta com um painel dinâmico de custo abaixo da prévia 3D, somando em tempo real os materiais extras de cada acessório escolhido (mira, cano/silenciador, coronha, grip, laser e pente) para produzir a arma pronta na Assembly Machine.</li>
+          <li><strong>Novo modo de batalha King of the Hill (KOTH):</strong> quando uma área contestada contém apenas 1 base estratégica, a batalha agora inicia no modo KOTH com disputa de bandeira única. Cada abate desconta 1 ticket e, a partir do primeiro abate ou captura da bandeira, o lado que não detém o ponto passa a perder tickets continuamente.</li>
+          <li><strong>Correções de guerra e territórios:</strong> dreno dinâmico de tickets por maioria de bandeiras no AAS após a primeira captura; possibilidade de adicionar novos vértices livres na contestação em modo expansão; correção do aviso &ldquo;Defendendo Ponto...&rdquo; em pontos já próprios (agora exibe status de ponto assegurado/recaptura); correção da barra de espaço no campo de Casus Belli; e correção da bandeira da facção na capital e nos avisos de entrada em território.</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
       <title>[v2.1.1] Correção imediata de inicialização do servidor</title>
       <link>https://github.com/cmarcelomoro/SteelPact-Mod/commits/1.20.1</link>
       <guid isPermaLink="false">steelpact-2.1.1-2026-12-31-1636</guid>

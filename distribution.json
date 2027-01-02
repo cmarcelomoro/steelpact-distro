@@ -7,7 +7,7 @@
       "name": "SteelPact Oficial",
       "description": "Servidor Oficial SteelPact - Soberania e Guerra (Minecraft 1.20.1)",
       "icon": "https://cmarcelomoro.github.io/steelpact-distro/icon.png",
-      "version": "2.1.1",
+      "version": "2.2.0",
       "address": "151.247.155.22:25705",
       "minecraftVersion": "1.20.1",
       "javaOptions": {
@@ -817,8 +817,8 @@
             "value": true
           },
           "artifact": {
-            "size": 74086807,
-            "MD5": "fb2d76a8dafe05146e23217ce978334a",
+            "size": 74131184,
+            "MD5": "16081faf654edc24768b711856953176",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/hbm-steelpact-edition-0.1.8.jar",
             "path": "mods/hbm-steelpact-edition-0.1.8.jar"
           }
@@ -1055,8 +1055,8 @@
             "value": true
           },
           "artifact": {
-            "size": 2335440,
-            "MD5": "b43c6bc5b7874025a8d32671df1dbb6d",
+            "size": 2335634,
+            "MD5": "45bf9ba5c643fda0df456aafc790fcd2",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-1.20.1-1.0.0.jar",
             "path": "mods/SteelPact-1.20.1-1.0.0.jar"
           }
@@ -1083,8 +1083,8 @@
             "value": true
           },
           "artifact": {
-            "size": 58532517,
-            "MD5": "fca7d6c580626493d133c04bf31a37a7",
+            "size": 58543140,
+            "MD5": "d5d0f3c6e1d2dac9bff6fcc768468dcd",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/steelpact-tacz-sbw-tweaks-1.2.0.jar",
             "path": "mods/steelpact-tacz-sbw-tweaks-1.2.0.jar"
           }
