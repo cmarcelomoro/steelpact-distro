@@ -9,6 +9,30 @@
     <language>pt-BR</language>
 
     <item>
+      <title>[v2.4.0] Tiers T1–T5 centralizados, novas cores de blueprints, receitas no REI e recorte 3D</title>
+      <link>https://github.com/cmarcelomoro/steelpact-distro/releases/tag/v1.20.1-2.0.0</link>
+      <guid isPermaLink="false">steelpact-2.4.0-2027-01-02-0540</guid>
+      <category>v2.4.0</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 05:40:59 -0300</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> v2.4.0 &bull; <strong>Data/Hora:</strong> 02/01/2027 às 05:40 (-03:00)</p>
+        <h3>Novidades e Melhorias</h3>
+        <ul>
+          <li><strong>Tiers T1–T5 centralizados no SteelPact Mod:</strong> a Caixa de Blueprints e os blueprints de armas e veículos agora consultam diretamente a classificação oficial do SteelPact (com filtro T1–T5 e cores distintas), sincronizando automaticamente quando atualizados pelo servidor.</li>
+          <li><strong>Novas cores e ícones estilo HBM para blueprints:</strong> <strong>Armas Padrão</strong> em azul real, <strong>Armas Editadas</strong> em verde esmeralda tático, <strong>Veículos Terrestres</strong> em vermelho e preto e <strong>Aeronaves (aviões e helicópteros)</strong> em dourado/âmbar aeroespacial.</li>
+          <li><strong>Receita exclusiva da AK47 Special (Signature):</strong> agora requer <strong>3 barras de ouro</strong> além da eletrônica (Circuito Básico) e lente de vidro da mira holográfica nativa.</li>
+        </ul>
+        <h3>Correções</h3>
+        <ul>
+          <li><strong>Receitas de armas no REI corrigidas:</strong> ao pressionar <strong>R</strong> sobre armas do TaCZ no REI, as receitas da <strong>Assembly Machine (HBM)</strong> voltam a aparecer corretamente mesmo após sincronização tardia do servidor.</li>
+          <li><strong>Prévias 3D recortadas dentro da caixa:</strong> fuzis longos (como a AXSR) não vazam mais para cima das listas na <strong>Caixa de Blueprints</strong> nem na tela <strong>Editar Armamento</strong>.</li>
+          <li><strong>Base v2.3.0 totalmente preservada:</strong> todas as melhorias de radar 2D/terminal (<strong>H</strong>), travamento SAM (<strong>X</strong>), loop e flares do Stinger/Igla, retículo CCIP, HUD 3D limpo, correção do Ka-52 e traçantes realistas continuam incluídas.</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
       <title>[v2.3.0] Radar funcional, travamento de mísseis e flares, retículo CCIP, painel 3D limpo e correções de travamentos</title>
       <link>https://github.com/cmarcelomoro/steelpact-distro/releases/tag/v1.20.1-2.0.0</link>
       <guid isPermaLink="false">steelpact-2.3.0-2027-01-02-0426</guid>
