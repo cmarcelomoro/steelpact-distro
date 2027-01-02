@@ -9,6 +9,23 @@
     <language>pt-BR</language>
 
     <item>
+      <title>[v2.4.1] Cadência real dos autocanhões/SPAAs restaurada e radar 2D reposicionado</title>
+      <link>https://github.com/cmarcelomoro/steelpact-distro/releases/tag/v1.20.1-2.0.0</link>
+      <guid isPermaLink="false">steelpact-2.4.1-2027-01-02-0523</guid>
+      <category>v2.4.1</category>
+      <dc:creator>Equipe SteelPact</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 05:23:00 -0400</pubDate>
+      <content:encoded><![CDATA[
+        <p><strong>Versão do modpack:</strong> v2.4.1 &bull; <strong>Data/Hora:</strong> 02/01/2027 às 05:23 (-04:00)</p>
+        <h3>Correções</h3>
+        <ul>
+          <li><strong>Cadência de tiro restaurada em autocanhões e SPAAs:</strong> corrigido o problema da versão anterior que deixava autocanhões e veículos antiaéreos atirando muito devagar (cerca de 1 tiro por segundo). Agora todas as armas de veículos voltam a disparar na sua velocidade real, mantendo também a correção da metralhadora do Tiger UHT.</li>
+          <li><strong>Radar 2D reposicionado:</strong> o radar compacto agora fica no <strong>lado direito central da tela</strong>, sem cobrir o mostrador de posição, casco, status, vida ou velocidade do veículo no canto inferior esquerdo, nem o minimapa ou os slots de munição.</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
       <title>[v2.4.0] Tiers T1–T5 centralizados, novas cores de blueprints, receitas no REI e recorte 3D</title>
       <link>https://github.com/cmarcelomoro/steelpact-distro/releases/tag/v1.20.1-2.0.0</link>
       <guid isPermaLink="false">steelpact-2.4.0-2027-01-02-0540</guid>

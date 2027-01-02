@@ -7,7 +7,7 @@
       "name": "SteelPact Oficial",
       "description": "Servidor Oficial SteelPact - Soberania e Guerra (Minecraft 1.20.1)",
       "icon": "https://cmarcelomoro.github.io/steelpact-distro/icon.png",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "address": "151.247.155.22:25705",
       "minecraftVersion": "1.20.1",
       "javaOptions": {
@@ -1069,8 +1069,8 @@
             "value": true
           },
           "artifact": {
-            "size": 658525899,
-            "MD5": "7aa2b6021e3b852e0fa0612e7b999e96",
+            "size": 658526261,
+            "MD5": "e20107e9ad1c1663c227182628b27106",
             "url": "https://github.com/cmarcelomoro/steelpact-distro/releases/download/v1.20.1-2.0.0/SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar",
             "path": "mods/SteelPact-SuperbWarfare-0.8.9-spvp.1-mc1.20.1.jar"
           }
